@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+.DS_Store
+
+.vscode/
+
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Python packaging
+*.egg-info/
+
+.mypy_cache/
+.pytest_cache/
+```
